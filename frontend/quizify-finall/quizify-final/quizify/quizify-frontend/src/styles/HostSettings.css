@@ -1,0 +1,89 @@
+.host-settings-page {
+    min-height: 100vh;
+    padding: 35px;
+    background: #f6f4ff;
+}
+
+.settings-back-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: none;
+    background: transparent;
+    color: #7650e8;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+.host-settings-page h1 {
+    color: #29244a;
+    margin-bottom: 10px;
+}
+
+.host-settings-page>p {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.settings-form {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 700px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.settings-form h2 {
+    color: #29244a;
+    margin: 20px 0;
+}
+
+.settings-form label {
+    display: block;
+    color: #555;
+    margin: 15px 0 8px;
+}
+
+.settings-form input:not([type="checkbox"]) {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.settings-form .notification-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.save-settings-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 25px;
+    padding: 12px 22px;
+    background: #7650e8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.save-settings-btn:hover {
+    background: #6240cc;
+}
+
+@media (max-width: 600px) {
+    .host-settings-page {
+        padding: 20px;
+    }
+
+    .settings-form {
+        padding: 20px;
+    }
+}

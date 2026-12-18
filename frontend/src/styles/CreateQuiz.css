@@ -1,0 +1,154 @@
+.create-quiz-page {
+    min-height: 100vh;
+    background: #f6f5fb;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+}
+
+.back-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: none;
+    background: none;
+    color: #7651e8;
+    font-size: 15px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.create-quiz-container {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #00000008;
+}
+
+.create-quiz-container h1 {
+    color: #242344;
+    margin-bottom: 8px;
+}
+
+.create-quiz-container p {
+    color: #888;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 20px;
+    flex: 1;
+}
+
+.form-group label,
+.question-card label {
+    font-weight: bold;
+    color: #303047;
+}
+
+.form-group input,
+.form-group select,
+.question-card input[type="text"] {
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.form-row {
+    display: flex;
+    gap: 18px;
+}
+
+.create-quiz-container h2 {
+    margin: 30px 0 20px;
+    color: #242344;
+}
+
+.question-card {
+    background: #faf9ff;
+    border: 1px solid #e5e0f5;
+    padding: 22px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.question-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.question-heading h3 {
+    color: #51439a;
+}
+
+.delete-btn {
+    border: none;
+    background: #ffe8e8;
+    color: #d33;
+    padding: 9px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.option-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 12px 0;
+}
+
+.option-row input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #7651e8;
+}
+
+.question-card small {
+    color: #888;
+}
+
+.add-question-btn,
+.save-quiz-btn {
+    padding: 13px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.add-question-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #eee9ff;
+    color: #7651e8;
+    margin-bottom: 20px;
+}
+
+.save-quiz-btn {
+    display: block;
+    width: 100%;
+    background: #7651e8;
+    color: white;
+    font-size: 16px;
+}
+
+@media (max-width: 700px) {
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .create-quiz-container {
+        padding: 20px;
+    }
+}

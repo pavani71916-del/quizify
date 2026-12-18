@@ -1,0 +1,211 @@
+.host-dashboard {
+    display: flex;
+    min-height: 100vh;
+    background: #f6f5fb;
+    font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.host-sidebar {
+    width: 240px;
+    background: #242344;
+    color: white;
+    padding: 30px 20px;
+}
+
+.host-sidebar h2 {
+    color: #a78bfa;
+    font-size: 28px;
+    margin-bottom: 35px;
+}
+
+.host-sidebar p {
+    color: #aaa8c5;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.host-sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.host-sidebar nav a {
+    color: white;
+    text-decoration: none;
+    padding: 13px;
+    border-radius: 8px;
+}
+
+.host-sidebar nav a:hover {
+    background: #51439a;
+}
+
+.host-sidebar button {
+    margin-top: 40px;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    background: #51439a;
+    color: white;
+    cursor: pointer;
+}
+
+/* Main */
+.host-main {
+    flex: 1;
+    padding: 35px;
+}
+
+.host-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.host-header h1 {
+    color: #242344;
+}
+
+.host-header p {
+    color: #888;
+}
+
+.create-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #7651e8;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+/* Statistics */
+.host-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px #00000008;
+}
+
+.stat-card svg {
+    color: #7651e8;
+    width: 28px;
+    height: 28px;
+}
+
+.stat-card h3 {
+    color: #777;
+    font-size: 14px;
+}
+
+.stat-card h2 {
+    color: #242344;
+    font-size: 28px;
+}
+
+/* Recent Quizzes */
+.host-content {
+    background: white;
+    margin-top: 35px;
+    padding: 25px;
+    border-radius: 14px;
+}
+
+.quiz-row {
+    display: grid;
+    grid-template-columns: 2fr 1.5fr 1fr 1fr;
+    padding: 18px 10px;
+    border-bottom: 1px solid #eee;
+    gap: 10px;
+}
+
+.status {
+    color: #16a36a;
+    font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .host-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .host-sidebar {
+        width: 160px;
+        padding: 20px 10px;
+    }
+
+    .host-main {
+        padding: 15px;
+    }
+
+    .host-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .host-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .quiz-row {
+        grid-template-columns: 1fr;
+    }
+}
+.live-session-card {
+    background: #ffffff;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.live-session-card h2 {
+    color: #29244a;
+    margin-bottom: 10px;
+}
+
+.live-session-card p {
+    color: #777;
+    margin-bottom: 18px;
+}
+
+.live-session-card button {
+    background: #7650e8;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.generated-pin {
+    margin-top: 20px;
+    padding: 20px;
+    background: #f1edff;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.generated-pin h1 {
+    color: #7650e8;
+    font-size: 36px;
+    letter-spacing: 5px;
+}

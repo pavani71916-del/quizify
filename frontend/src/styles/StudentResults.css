@@ -1,0 +1,99 @@
+.student-results-page {
+    min-height: 100vh;
+    padding: 35px;
+    background: #f6f4ff;
+}
+
+.results-back-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: none;
+    background: transparent;
+    color: #7650e8;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+.student-results-page h1 {
+    color: #29244a;
+    margin-bottom: 10px;
+}
+
+.student-results-page>p {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.results-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.result-stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.result-stat-card svg {
+    color: #7650e8;
+}
+
+.result-stat-card h2 {
+    font-size: 30px;
+    color: #29244a;
+    margin: 12px 0 5px;
+}
+
+.result-stat-card p {
+    color: #777;
+}
+
+.results-table-container {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    overflow-x: auto;
+}
+
+.results-table-container h2 {
+    color: #29244a;
+    margin-bottom: 20px;
+}
+
+.results-table-container table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.results-table-container th,
+.results-table-container td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.results-table-container th {
+    background: #f1edff;
+    color: #7650e8;
+}
+
+.no-results {
+    color: #777;
+    padding: 20px 0;
+}
+
+@media (max-width: 768px) {
+    .results-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .student-results-page {
+        padding: 20px;
+    }
+}
